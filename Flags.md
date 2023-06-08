@@ -1,6 +1,6 @@
 # TMP_empirical_docker.py flags
 ### -ro --run_output (Required)
-- Takes a path to a directory that will hold the results of each run. 
+- Takes a path to a directory where you want the run results to be written
 - If you are planning on running this multiple times you should store all the results in the same directory. 
 - The path to the directory can be direct or absolute.
 ### -f --path_to_fq (Required)
@@ -82,10 +82,17 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 
 # TMP_comparative_docker.py flags
 ### -po --pairwise_output (Required)
+- Takes a path to a directory where you want the pairwise results to be written
+- The path can be absolute or direct
 ### -mo --multi_output (Required)
+- Takes a path to a directory where you want the multivariate results to be written
+- The path can be absolute or direct
 ### -r --runs_dir (Required)
+- Takes a path to the directory that stores all the run output from TMP_empirical.py
+- The path can be absolute or direct
+- Note this should be the same directory specified by the -ro flag from TMP_empirical.py
 ### -p --pairwise_tsv 
-- Used to specify a path to a tsv file containg pairwise comparisons
+- Used to specify a path to a tsv file containing pairwise comparisons
 - The path can be absolute or direct
 - If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
 - If you make your own tsv you must use this header 
@@ -101,7 +108,7 @@ id	base_treatment	stim_treatment	base_run	stim_run
 4	FBS	Marin-1	19664	20250
 ```
 ### -m --multi_tsv
-- Used to specify a path to a tsv file containg multivariate comparisons
+- Used to specify a path to a tsv file containing multivariate comparisons
 - The path can be absolute or direct
 - If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
 - If you make your own tsv you must use this header 
