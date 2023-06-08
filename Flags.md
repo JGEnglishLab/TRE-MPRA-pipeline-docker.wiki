@@ -34,12 +34,13 @@
 
 ### -dt --path_to_dna_tsv
 - Specify the path to the DNA TSV
+- The path can be absolute or direct
 - DNA TSV is only needed if more than one DNA sample is present in treatment TSV
 - The DNA TSV is used to specify which DNA samples correspond to which RNA samples
 - Do not include a header for your tsv file
 - The first column corresponds to DNA sample numbers, the second column corresponds to RNA sample numbers
 - Each RNA sample must correspond to 1 and only 1 DNA sample
-- If you had a treatment TSV that looked like the one above (see -t) you would creat a DNA TSV like the one below
+- If you had a treatment TSV that looked like the one above (see -t) you would create a DNA TSV like the one below
 ```
 6   1
 6   2
@@ -51,6 +52,7 @@
 
 ### -s --path_to_spikein_file
 - Used to specify a path to a file containing spike-in sequences
+- The path can be absolute or direct
 - Spike-in file should contain one spike in per-line
 - Spike-in should be 24 nucleotides and only contain ATGC characters
 - See example of a spike-in file.
@@ -71,6 +73,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 ### -d --path_to_DNA_fastq
 - Sometimes you may not keep the DNA fastq files in the same location that your RNA fastq files
 - Use this flag to specify the path to the directory containing the fastq files for your DNA samples
+- The path can be absolute or direct
 
 ### -r --run_name
 * Used to specify the name of the run
@@ -82,5 +85,43 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 ### -mo --multi_output (Required)
 ### -r --runs_dir (Required)
 ### -p --pairwise_tsv 
+- Used to specify a path to a tsv file containg pairwise comparisons
+- The path can be absolute or direct
+- If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
+- If you make your own tsv you must use this header 
+- `id	base_treatment	stim_treatment	base_run	stim_run`
+- The id column should just contain a unique integer for each row
+- See example below
+
+```
+id	base_treatment	stim_treatment	base_run	stim_run
+1	Serum-Free	Marin-1	19664	20250
+2	ADRB2-2	ADRB2-5	20250	20250
+3	Marin-1	ADRB2-5	20250	20250
+4	FBS	Marin-1	19664	20250
+```
 ### -m --multi_tsv
+- Used to specify a path to a tsv file containg multivariate comparisons
+- The path can be absolute or direct
+- If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
+- If you make your own tsv you must use this header 
+- `id	treatment	run`
+- The id column should be used to specify the multivariate comparisons, for example if you wanted to compare treatments A, B and C against each other, you would give them all the same id
+- See example below
+
+```
+id	treatment	run
+1	Marin-1	20250
+1	Marin-2	20250
+1	Marin-3	20250
+2	Serum Free	19664
+2	ADRB2-2	20250
+2	ADRB2-5	20250
+3	Serum Free	19664
+3	ADRB2-5	20250
+3	Marin-3	20250
+3	FBS	19664
+```
 ### -n --n_workers
+- Takes an integer to specify the number of threads used by MPRAnalyze
+- Default is 1
