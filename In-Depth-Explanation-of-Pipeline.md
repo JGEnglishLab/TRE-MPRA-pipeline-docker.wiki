@@ -1,11 +1,11 @@
 # Creating Snakemake files
 
-Each time TMP_empirical.py is run. A new directory is created in the `runs/` directory that contains a Snakemake file, and all the necessary files and directories to run said Snakemake file. The following are the steps run by the Snakemake file.
+Each time TMP_empirical_docker.py is run. A new directory is created that contains a Snakemake file, and all the necessary files and directories to run said Snakemake file. The following are the steps run by the Snakemake file.
 
 ## trim_fastqs
 
 ### input: file_info.csv
-file_info.csv is created by TMP_empirical.py. It contains the path to each fastq file and a boolean stating if that file must be joined or not. TMP_empirical.py automatically finds which file names should be joined by looking for file names that are the same except for an `R1` vs. `R2`.
+file_info.csv is created by TMP_empirical_docker.py. It contains the path to each fastq file and a boolean stating if that file must be joined or not. TMP_empirical.py automatically finds which file names should be joined by looking for file names that are the same except for an `R1` vs. `R2`.
 
 ### output: fastqs_trimmed.txt
 This is an empty text file to tell Snakemake that this step is complete.
@@ -16,7 +16,7 @@ It loops through all of the files that will later be joined and trims them using
 ## join_fastqs
 
 ### input: fastqs_trimmed.txt
-Also uses a csv file names `joined_files/matching_names.csv` created by TMP_empirical.py. This file contains the names that will be used for joined files.
+Also uses a csv file names `joined_files/matching_names.csv` created by TMP_empirical_docker.py. This file contains the names that will be used for joined files.
 ### output: fastqs_joined.txt
 This is an empty text file to tell Snakemake that this step is complete.\
 Also creates a directory called `un_files`. This contains files that have the un-joined reads from read 1 and read2.\
