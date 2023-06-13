@@ -5,3 +5,5 @@ Start by installing Docker on the machine that you will use to run the analysis.
 After you set up docker, run the following command
 
 `docker pull samhimes92/tmp`
+
+This will download the docker image that contains all the requirements to run TRE-MPRA-Pipeline.
