@@ -8,6 +8,8 @@ TRE-MPRA-Pipeline (TMP) was designed to allow users to be able to analyze their 
 
 Here is a walk-through of some example data.
 
+[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/In-Depth-Explanation-of-Pipeline) is an in-depth explanation of the pipeline.
+
 # Workflow 
 
 The general workflow is as follows. For each of your runs, you will run TMP_empirical_docker.py. This will generate the empirical results for all of the treatment types of that particular run. After running TMP_empirical_docker.py for each of your runs, run TMP_comparative_docker.py to create and run comparisons. TMP_comparative_docker.py allows you to run pairwise comparisons (a baseline vs. a stimulated treatment) and multivariate comparisons (more than 2 treatments). 
