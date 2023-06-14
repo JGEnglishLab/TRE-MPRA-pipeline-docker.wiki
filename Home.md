@@ -6,7 +6,7 @@ TRE-MPRA-Pipeline (TMP) was designed to allow users to be able to analyze their 
 
 [Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Flags) is an explanation of the flags.
 
-Here is a walk-through of some example data.
+[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Walk-through-of-test-data) is a walk-through of some example data.
 
 [Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/In-Depth-Explanation-of-Pipeline) is an in-depth explanation of the pipeline.
 
