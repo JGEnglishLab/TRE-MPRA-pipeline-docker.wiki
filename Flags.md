@@ -80,6 +80,10 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 * The same string you enter here will be seen in the /runs directory
 * The name may not incluc "_" or "/"
 
+### -n --n_workers
+- Takes an integer to specify the number of threads used by MPRAnalyze
+- Default is 1
+
 # TMP_comparative_docker.py flags
 ### -po --pairwise_output (Required)
 - Takes a path to a directory where you want the pairwise results to be written
