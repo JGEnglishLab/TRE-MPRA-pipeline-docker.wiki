@@ -114,7 +114,7 @@ Then run the following command. If you need to use `sudo` to run docker add the 
 
 Note that if all of your fastq files were in the same directory, you would not use the -d flag. The -d flag is only used if you happen to have separate directories for holding your RNA fastq and DNA fastq files.
 
-See [here] for a more comprehensive look at the flags used.
+See [here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Flags) for a more comprehensive look at the flags used.
 
 When this command is run, a new directory named `test/` will be created in the `run1_output/` directory. This directory will include; a Snakemake file that will run the whole pipeline, all of the intermediate files used in the pipeline, and the output files. (see Explanation of output files)
 
