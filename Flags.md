@@ -32,6 +32,9 @@
 8   DNA
 ```
 
+### --sudo
+- Use if you need sudo permissions to run docker
+
 ### -dt --path_to_dna_tsv
 - Specify the path to the DNA TSV
 - The path can be absolute or direct
@@ -95,6 +98,8 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - Takes a path to the directory that stores all the run output from TMP_empirical.py
 - The path can be absolute or direct
 - Note this should be the same directory specified by the -ro flag from TMP_empirical.py
+### --sudo
+- Use if you need sudo permissions to run docker
 ### -p --pairwise_tsv 
 - Used to specify a path to a tsv file containing pairwise comparisons
 - The path can be absolute or direct
