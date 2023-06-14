@@ -6,7 +6,7 @@ To run TMP_empirical_docker.py on the test data enter the following command
 To run TMP_comparative_docker.py on the test data enter the following command
 `python TMP_comparative_docker.py -po test_data/run1_pairwise_output/ -mo test_data/run1_multi_output/ -p test_data/pairwise_comparisons.tsv -m test_data/multi_comparisons.tsv -r test_data/run1_output/`
 
-Add the --sudo flag if you need sudo to run docker images.
+Add the `--sudo` flag if you need sudo to run docker images.
 
 # Explanation of input files
 
