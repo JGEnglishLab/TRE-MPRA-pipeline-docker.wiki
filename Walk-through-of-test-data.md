@@ -1,4 +1,8 @@
 TLDR
+Before running either command, make sure that you have already seen the [instructions for setup](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Set-Up) and that you've pulled the docker image using the following command
+
+`docker pull samhimes92/tmp`
+
 To run TMP_empirical_docker.py on the test data enter the following command
 
 `python TMP_empirical_docker.py -ro test_data/run1_output/ -f test_data/run1_rna -d test_data/run1_dna -dt test_data/run1_dna_map.tsv -t test_data/run1.tsv -r test`
