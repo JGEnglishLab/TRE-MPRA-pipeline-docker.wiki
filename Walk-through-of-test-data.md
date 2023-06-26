@@ -1,4 +1,4 @@
-### TLDR\
+### TLDR
 Before running either command, make sure that you have already seen the [instructions for setup](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Set-Up) and that you've pulled the docker image using the following command
 
 `docker pull samhimes92/tmp`
