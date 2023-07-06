@@ -106,7 +106,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - This flag is only necessary if the directory specified by -f doesn't contain all the fastq files
 - Use this flag to specify the path to the directory containing the fastq files for your DNA fastq files
 
-- e.g. "-d ../sequence_data/19919_dna_fq_files
+- e.g. "-d ../sequence_data/19919_dna_fq_files/"
 
 ### -r
 * Used to specify the name of the run
@@ -160,7 +160,7 @@ id	base_treatment	stim_treatment	base_run	stim_run
 ### -m 
 - Takes a path to a tsv file containing multivariate comparisons
 - The path can be absolute or direct
-- If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
+- If this flag is left blank TMP_comparative_docker.py will ask for user input to create the TSV
 - If you make your own tsv you must use this header 
 - `id	treatment	run`
 - The id column should be used to specify the multivariate comparisons, for example if you wanted to compare treatments A, B and C against each other, you would give them all the same id
