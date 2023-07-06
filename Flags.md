@@ -1,7 +1,7 @@
 # TMP_empirical_docker.py flags
 ### -ro --run_output (Required)
 - Takes a path to a directory where you want the run results to be written
-- The path to the directory can be direct or absolute.
+- The path to the directory can be direct or absolute
 - If you are planning on running this multiple times you should store all the results in the same directory
 - e.g. "-ro ../my_empirical_results/"
 
