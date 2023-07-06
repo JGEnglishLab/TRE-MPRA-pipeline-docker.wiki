@@ -161,7 +161,7 @@ id	base_treatment	stim_treatment	base_run	stim_run
 - e.g. "-p ../pairwise_comparisons.tsv"
 
 ### -m --multi_tsv
--     Takes a path to a tsv file containing multivariate comparisons
+- Takes a path to a tsv file containing multivariate comparisons
 - The path can be absolute or direct
 - If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
 - If you make your own tsv you must use this header 
