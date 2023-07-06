@@ -9,7 +9,7 @@
 - Takes a path to the directory that holds the fastq files
 - The path may be absolute or direct
 - The fastq files inside the directory may be ".fq", ".fastq", ".fq.gz", or ".fastq.gz" files
-- e.g. "-f ../sequence_data/19919_fq_files"
+- e.g. "-f ../sequence_data/19919_fq_files/"
 
 ### -t (Required)
 - Takes a path to the treatment TSV
