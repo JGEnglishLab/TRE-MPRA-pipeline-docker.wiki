@@ -11,21 +11,6 @@
 - The fastq files inside the directory may be ".fq", ".fastq", ".fq.gz", or ".fastq.gz" files
 - e.g. "-f ../sequence_data/19919_fq_files"
 
-### -i
-- Takes a path to an ignore file
-- The path may be absolute or direct
-- An ignore file may be used to specify which fastq files in the directories specified by -f and -d should be ignored
-- Each file name should appear on a separate line
-- See example of ignore file
-```
-19919X5_S5_L001_R2_001.fastq.gz
-19919X5_S5_L001_R2_001.fastq.gz
-undetermined.fq
-undetermined.fq
-```
-
-- e.g. "-i ../ignore.txt"
-
 ### -t (Required)
 - Takes a path to the treatment TSV
 - The path may be absolute or direct
@@ -52,9 +37,20 @@ undetermined.fq
 
 - e.g. "-t ../19919_treatments.tsv
 
+### -i
+- Takes a path to an ignore file
+- The path may be absolute or direct
+- An ignore file may be used to specify which fastq files in the directories specified by -f and -d should be ignored
+- Each file name should appear on a separate line
+- See example of ignore file
+```
+19919X5_S5_L001_R2_001.fastq.gz
+19919X5_S5_L001_R2_001.fastq.gz
+undetermined.fq
+undetermined.fq
+```
 
-### --sudo
-- Set this flag if you need to sudo permission to run docker 
+- e.g. "-i ../ignore.txt"
 
 
 ### -dt 
@@ -122,6 +118,10 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - Default = 1
 - e.g. "-n 40"
 
+### --sudo
+- Set this flag if you need to sudo permission to run docker 
+
+
 # TMP_comparative_docker.py flags
 ### -po (Required)
 - Takes a path to a directory where you want the pairwise results to be written
@@ -133,13 +133,10 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - The path can be absolute or direct
 - e.g. "-mo ../my_multi_results/"
 ### -r (Required)
-- Takes a path to the directory that stores all the run output from TMP_empirical_docker.py
+- Takes a path to the directory that holds all the run output from TMP_empirical_docker.py
 - The path can be absolute or direct
 - Note this should be the same directory specified by the -ro flag from TMP_empirical_docker.py
 - e.g. "-r ../runs_output/"
-
-### --sudo
-- Set this flag if you need to sudo permission to run docker 
 
 ### -p  
 - Takes a path to a tsv file containing pairwise comparisons
@@ -189,3 +186,6 @@ id	treatment	run
 - Takes an integer to specify the number of threads to be used by MPRAnalyze
 - Default = 1
 - e.g. "-n 40"
+
+### --sudo
+- Set this flag if you need to sudo permission to run docker 
