@@ -1,11 +1,11 @@
 # TMP_empirical_docker.py flags
-### -ro --run_output (Required)
+### -ro (Required)
 - Takes a path to a directory where you want the run results to be written
 - The path to the directory can be direct or absolute
 - If you are planning on running this multiple times you should store all the results in the same directory
 - e.g. "-ro ../my_empirical_results/"
 
-### -f --path_to_fq (Required)
+### -f (Required)
 - Takes a path to the directory that holds the fastq files
 - The path may be absolute or direct
 - The fastq files inside the directory may be ".fq", ".fastq", ".fq.gz", or ".fastq.gz" files
@@ -26,7 +26,7 @@ undetermined.fq
 
 - e.g. "-i ../ignore.txt"
 
-### -t --path_to_treatment_tsv (Required)
+### -t (Required)
 - Takes a path to the treatment TSV
 - The path may be absolute or direct
 - Treatment TSV is used to pair sample numbers with treatment names
@@ -57,7 +57,7 @@ undetermined.fq
 - Set this flag if you need to sudo permission to run docker 
 
 
-### -dt --path_to_dna_tsv
+### -dt 
 - Takes a path to the DNA TSV
 - The path can be absolute or direct
 - DNA TSV is only required if more than one DNA sample is present in treatment TSV
@@ -78,7 +78,7 @@ undetermined.fq
     e.g. "-t ../19919_treatments.tsv
 
 
-### -s --path_to_spikein_file
+### -s 
 - Takes a path to a Spike-in file
 - The path can be absolute or direct
 - Spike-in file should contain one spike in per-line
@@ -91,7 +91,7 @@ CGGAGACACTTAATAGCCTCTAAC
 ATGTTAGTGAGTGTGCGAAGTAGG
 ```
 - e.g. -s ../spike-in.txt
-### -sr --sample_number_regex
+### -sr 
 - Takes a string that will be used as a regular expression to extract sample numbers
 - Default = "S"
 - If your file names looked like this 19919X42_S42_L001_R2_001.fastq.gz
@@ -99,11 +99,11 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - If your file names looked like this 19919_sample_number_42_R1_L001.fastq.gz
 - You would put " -sr sample_number_" to automatically detect the 42 as the sample number 
 - Any numbers directly following the string that you provide will be read as the sample number
-- In the case where not every fastq file follows the same pattern, TMP_empirical.py will ask for manual user input for files that do not follow the pattern
+- In the case where not every fastq file follows the same pattern, TMP_empirical_docker.py will ask for manual user input for files that do not follow the pattern
 
 - e.g. "-sr sample_number_"
 
-### -d --path_to_DNA_fastq
+### -d
 - Takes a path to DNA fastq files
 - The path may be absolute or direct    
 - Sometimes you may not keep the DNA fastq files in the same location as your RNA fastq files
@@ -112,39 +112,39 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 
 - e.g. "-d ../sequence_data/19919_dna_fq_files
 
-### -r --run_name
+### -r
 * Used to specify the name of the run
 * The same string you enter here will be seen in the /runs directory
 * The name may not incluc "_" or "/"
 
-### -n --n_workers
+### -n 
 - Takes an integer to specify the number of threads to be used by MPRAnalyze
 - Default = 1
 - e.g. "-n 40"
 
 # TMP_comparative_docker.py flags
-### -po --pairwise_output (Required)
+### -po (Required)
 - Takes a path to a directory where you want the pairwise results to be written
 - The path can be absolute or direct
 - e.g. "-po ../my_pairwise_results/
 
-### -mo --multi_output (Required)
+### -mo (Required)
 - Takes a path to a directory where you want the multivariate results to be written
 - The path can be absolute or direct
 - e.g. "-mo ../my_multi_results/"
-### -r --runs_dir (Required)
+### -r (Required)
 - Takes a path to the directory that stores all the run output from TMP_empirical_docker.py
 - The path can be absolute or direct
-- Note this should be the same directory specified by the -ro flag from TMP_empirical.py
+- Note this should be the same directory specified by the -ro flag from TMP_empirical_docker.py
 - e.g. "-r ../runs_output/"
 
 ### --sudo
 - Set this flag if you need to sudo permission to run docker 
 
-### -p --pairwise_tsv 
+### -p  
 - Takes a path to a tsv file containing pairwise comparisons
 - The path may be absolute or direct
-- If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
+- If this flag is left blank TMP_comparative_docker.py will ask for user input to create the TSV
 - If you make your own tsv you must use this header 
 - `id	base_treatment	stim_treatment	base_run	stim_run`
 - The id column should just contain a unique integer for each row
@@ -160,7 +160,7 @@ id	base_treatment	stim_treatment	base_run	stim_run
 
 - e.g. "-p ../pairwise_comparisons.tsv"
 
-### -m --multi_tsv
+### -m 
 - Takes a path to a tsv file containing multivariate comparisons
 - The path can be absolute or direct
 - If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
@@ -185,7 +185,7 @@ id	treatment	run
 
 - e.g. "-m ../multi_comparisons.tsv"
 
-### -n --n_workers
+### -n
 - Takes an integer to specify the number of threads to be used by MPRAnalyze
 - Default = 1
 - e.g. "-n 40"
