@@ -2,7 +2,7 @@
 
 TRE-MPRA-Pipeline (TMP) was designed to allow users to be able to analyze their own fastq files after performing Massively Parallel Reporter Assays (MPRA) studies using the TRE library from the [English lab](https://www.english.biochem.utah.edu/). This pipeline relies heavily on [MPRAnalyze](https://www.bioconductor.org/packages/release/bioc/html/MPRAnalyze.html).
 
-[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Set-Up) are instructions on how to download and pull the docker image.
+[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Set-Up) are instructions on how to download and pull the docker image and how to set up the docker image runner scripts.
 
 [Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Flags) is an explanation of the flags.
 
