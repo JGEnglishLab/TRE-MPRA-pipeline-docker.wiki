@@ -83,7 +83,7 @@ The other columns may not include commas (,)
 
 >_***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
 ```
-sample_number	short_name	long_name	concentration	time	cell_type
+sample_number	treatment	long_name	concentration	time	cell_type
 1	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
 2	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
 3	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
@@ -106,11 +106,11 @@ DNA_sample_number	RNA_sample_number
 ```
 
 ## multi_comparisons.tsv
-This tsv is used to specify the multivariate comparisons for TMP_comparative.py. In this case, there is only one multivariate comparison, Dexamethasone vs. Serum Free vs. FBS. If we had more multivariate comparisons that we wanted to make, we would add them to the tsv with a new id.
+This tsv is used to specify the multivariate comparisons for TMP_comparative.py. In this case, there is only one multivariate comparison, Dex vs. SF vs. FBS. If we had more multivariate comparisons that we wanted to make, we would add them to the tsv with a new id.
 ```
 id	treatment	run
-1	Dexamethasone	run1
-1	Serum Free	run1
+1	Dex	run1
+1	SF	run1
 1	FBS	run1
 ```
 
@@ -119,13 +119,13 @@ This tsv is used to specify the pairwise comparisons for TMP_comparative.py.
 
 ```
 id	base_treatment	stim_treatment	base_run	stim_run
-1	Serum Free	FBS	run1	run1
-2	Serum Free	Dexamethasone	run1	run1
+1	SF	FBS	run1	run1
+2	SF	Dex	run1	run1
 ```
 
-# Running TMP_emperical.py
+# Running TMP_empirical.py
 
-To run TMP_emperical.py start by making sure that you have all the [dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up) installed and the conda environment activated.
+To run TMP_empirical.py start by making sure that you have all the [dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up) installed and the conda environment activated.
 
 `python TMP_empirical.py -r run1 -f test_data/input/run1_rna -d test_data/input/run1_dna -t test_data/input/run1.tsv -dt test_data/input/run1_dna_map.tsv`
 
@@ -137,7 +137,7 @@ When this command is run, a new directory named `run1/` will be created in the `
 
 # Running TMP_comparative.py
 
-When running TMP_comparative.py you can either create the tsv files yourself ahead of time, or TMP_comparative.py will prompt you to create them interactively. Either way, you must wait for TMP_emperical.py to finish before using TMP_comparative.py.
+When running TMP_comparative.py you can either create the tsv files yourself ahead of time, or TMP_comparative.py will prompt you to create them interactively. Either way, you must wait for TMP_empirical.py to finish before using TMP_comparative.py.
 
 If you decide to enter the comparisons manually, you will be given a prompt like this for creating pairwise comparisons.
 
@@ -174,11 +174,11 @@ Once you run TMP_comparative.py the output files will be written to the `multi_r
 
 # Explanation of output files
 
-## TMP_emperical.py output
+## TMP_empirical_docker.py output
 
-Each time you TMP_emperical.py a new directory will be created in the `runs/` directory. The name of the new directory will be the name of the run, which can be specified with the `-r` flag. This new directory will contain intermediate files used for the pipeline and output files. The main output is the `{run_name}__empirical_results.csv` file. 
+Each time you TMP_empirical_docker.py a new directory will be created in the directory specified by the -ro flag. If you run TMP_empirical_docker.py multiple times you should always specify the same output directory with -ro. The name of the new directory will be the name of the run, which can be specified with the `-r` flag. This new directory will contain intermediate files used for the pipeline and output files. The main output is the `{run_name}__empirical_results.csv` file. 
 
-### run_name__empirical_results.csv
+### {run_name}__empirical_results.csv
 
 The columns of `{run_name}__empirical_results.csv` will be the following
 * `architecture` 
@@ -197,6 +197,9 @@ The columns of `{run_name}__empirical_results.csv` will be the following
   * The number of DNA barcodes associated with this architecture and treatment
 * `RNA_barcodes_{treat name}`
   * The number of RNA barcodes associated with this architecture and treatment
+
+### {run_name}__meta_data.csv
+* This is used for keeping track of information about the run. We use it for our data visualization.
 
 ### /run_stats/
 The run_stats/ directory contains several files with information about the run. In order to understand most of these files, you need to understand the Starcode clustering step we take as a part of pre-processing the data. We use Starcode to cluster all of the barcode sequences for a given sample. We do this so that barcode counts that would be ignored due to sequencing error can still be attributed to a real barcode.
@@ -274,9 +277,9 @@ Shows a histogram of the number of DNA counts per barcode (post-filtering)
 Shows relative ratios of spike-ins if provided
 
 
-## TMP_comparative.py output
+## TMP_comparative_docker.py output
 
-When you run TMP_comparative.py the results will be stored in the `multi_results` and `comparative_results` directories. Each comparison will create two output files. The first one contains the results of the comparison, the second contains a list of architectures that were not present in the comparison. 
+When you run TMP_comparative_docker.py the multivariate and pairwaise will be stored in the directories specified by -mo and -po respectively. Each comparison will create two output files. The first one contains the results of the comparison, the second contains a list of architectures that were not present in the comparison. 
 
 The file names for pairwise files will be in this format `{Basal Treatment}__{Basal Run}_vs_{Stimulated Treatment}__{Stimulated Run}.csv`
 The file names for multivariate files will be in this format `{Treatment 1}__{Run 1}_vs_{Treatment 2}__{Run 2}_vs_{Treatment 3}__{Run 3}{...etc}.csv` 
