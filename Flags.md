@@ -163,7 +163,7 @@ id	base_treatment	stim_treatment	base_run	stim_run
 
 - e.g. "-p ../pairwise_comparisons.tsv"
 
-### -m 
+<!--### -m 
 - Takes a path to a tsv file containing multivariate comparisons
 - The path can be absolute or direct
 - If this flag is left blank TMP_comparative_docker.py will ask for user input to create the TSV
@@ -186,7 +186,7 @@ id	treatment	run
 3	FBS	19664
 ```
 
-- e.g. "-m ../multi_comparisons.tsv"
+- e.g. "-m ../multi_comparisons.tsv"-->
 
 ### -n
 - Takes an integer to specify the number of threads to be used by MPRAnalyze
