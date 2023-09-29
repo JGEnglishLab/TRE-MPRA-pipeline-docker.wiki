@@ -131,12 +131,13 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - The path can be absolute or direct
 - Default "./"
 - e.g. "-po ../my_pairwise_results/
-
+<!--
 ### -mo
 - Takes a path to a directory where you want the multivariate results to be written
 - The path can be absolute or direct
 - Default "./"
 - e.g. "-mo ../my_multi_results/"
+-->
 
 ### -r (Required)
 - Takes a path to the directory that holds all the run output from TMP_empirical_docker.py
