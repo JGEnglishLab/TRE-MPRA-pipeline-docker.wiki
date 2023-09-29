@@ -134,7 +134,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 
 <!--### -mo
 - Takes a path to a directory where you want the multivariate results to be written
-- The path can be absolute or direct
+- The path can be absolute or direct `yoy`
 - Default "./"
 - e.g. "-mo ../my_multi_results/"-->
 
