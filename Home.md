@@ -8,7 +8,7 @@ Here are [set up instructions](https://github.com/JGEnglishLab/TRE-MPRA-pipeline
 
 Here is [an explanation of the flags](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Flags).
 
-Here is a [walk-through of some example data](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Walk-through-of-test-data).
+Here is [a walk-through of some example data](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Walk-through-of-test-data).
 
 Here is [an in-depth explanation of the pipeline](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/In-Depth-Explanation-of-Pipeline).
 
