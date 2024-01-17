@@ -2,15 +2,15 @@
 
 TRE-MPRA-Pipeline (TMP) was designed to allow users to be able to analyze their own fastq files after performing Massively Parallel Reporter Assays (MPRA) studies using the TRE library from the [English lab](https://www.english.biochem.utah.edu/). This pipeline relies heavily on [MPRAnalyze](https://www.bioconductor.org/packages/release/bioc/html/MPRAnalyze.html).
 
-[Here](https://hub.docker.com/r/samhimes92/tmp) is a link to the docker hub.
+Here is a link to the [docker hub.](https://hub.docker.com/r/samhimes92/tmp)
 
-[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Set-Up) are instructions on how to download and pull the docker image and how to set up the docker image runner scripts.
+Here are [set up instructions](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Set-Up) for how to download and pull the docker image and how to set up the docker image runner scripts.
 
-[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Flags) is an explanation of the flags.
+Here is [an explanation of the flags](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Flags).
 
-[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Walk-through-of-test-data) is a walk-through of some example data.
+Here is a [walk-through of some example data](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/Walk-through-of-test-data).
 
-[Here](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/In-Depth-Explanation-of-Pipeline) is an in-depth explanation of the pipeline.
+Here is [an in-depth explanation of the pipeline](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker/wiki/In-Depth-Explanation-of-Pipeline).
 
 # Workflow 
 
