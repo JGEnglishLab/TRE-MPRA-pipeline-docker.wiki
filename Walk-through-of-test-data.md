@@ -304,16 +304,3 @@ The columns of the pairwise results will be the following
   * For example ALX3-1:224, 1, set1, minCMV
 
 
-The columns of the multivariate results will be the following
-* `statistic`
-* `pval`
-* `fdr`
-* `df.test`
-* `df.dna`
-* `df.rna.full`
-* `df.rna.red`
-* `architecture` 
-  * The name of the architecture
-  * Architecture names follow this pattern
-  * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
-  * For example ALX3-1:224, 1, set1, minCMV
