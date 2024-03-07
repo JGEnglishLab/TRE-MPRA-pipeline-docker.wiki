@@ -73,7 +73,7 @@ It is ok if your file names do not follow all the same conventions.
 
 
 ## run1.tsv
-This tsv pairs the sample numbers and treatment names. The only two columns that are required are the `sample_number` and `short_name`. The other columns are optional and will not do anything unless you plan to use it in a downstream analysis. We (The English Lab) will use the optional columns in our data visualization.
+This tsv pairs the sample numbers and treatment names. The only two columns that are required are the `sample_number` and `treatment`. The other columns are optional and will not do anything unless you plan to use it in a downstream analysis. We (The English Lab) will use the optional columns in our data visualization.
 
 Every number in the sample_number column must be unique.
 
