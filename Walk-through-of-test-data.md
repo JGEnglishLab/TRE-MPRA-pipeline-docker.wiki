@@ -70,6 +70,7 @@ It is ok if your file names do not follow all the same conventions.
 >  * A file that contains an "R" or "r" followed directly by a 2 will be treated as a "Read 2" or "Reverse read"
 >  * "Read 1" and "Read 2" files will automatically be paired if the only difference in the file name is the number following the "R" or "r"
 >  * If a "Read 2" file doesn't have a corresponding "Read 1" file, it will be ignored
+>  * If a file doesn't have an "R" or "r" followed directly by a 1 or 2. It will be treated as a "Read 1" or "Forward read" and will not be paired with another file.
 
 
 ## run1.tsv
