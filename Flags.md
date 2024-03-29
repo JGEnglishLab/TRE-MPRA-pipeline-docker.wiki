@@ -90,7 +90,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - e.g. -s ../spike-in.txt
 ### -sr 
 - Takes a string that will be used as a regular expression to extract sample numbers
-- Default = "S"
+- Default = "_S"
 - If your file names looked like this 19919X42_S42_L001_R2_001.fastq.gz
 - The default would call this file name to be sample number 42 because 42 directly follows "S"
 - If your file names looked like this 19919_sample_number_42_R1_L001.fastq.gz
