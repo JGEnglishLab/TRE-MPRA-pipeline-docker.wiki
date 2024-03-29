@@ -92,7 +92,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - Takes a string that will be used as a regular expression to extract sample numbers
 - Default = "_S"
 - If your file names looked like this 19919X42_S42_L001_R2_001.fastq.gz
-- The default would call this file name to be sample number 42 because 42 directly follows "S"
+- The default would call this file name to be sample number 42 because 42 directly follows "_S"
 - If your file names looked like this 19919_sample_number_42_R1_L001.fastq.gz
 - You would put " -sr sample_number_" to automatically detect the 42 as the sample number 
 - Any numbers directly following the string that you provide will be read as the sample number
