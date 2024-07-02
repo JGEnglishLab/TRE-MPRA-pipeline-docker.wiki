@@ -106,15 +106,6 @@ DNA_sample_number	RNA_sample_number
 42	8
 ```
 
-## multi_comparisons.tsv
-This tsv is used to specify the multivariate comparisons for TMP_comparative.py. In this case, there is only one multivariate comparison, Dex vs. SF vs. FBS. If we had more multivariate comparisons that we wanted to make, we would add them to the tsv with a new id.
-```
-id	treatment	run
-1	Dex	run1
-1	SF	run1
-1	FBS	run1
-```
-
 ## pairwise_comparisons.tsv
 This tsv is used to specify the pairwise comparisons for TMP_comparative.py. 
 
@@ -164,15 +155,14 @@ So in this case, if you wanted to compare Serum Free against FBS (with Serum Fre
 
 You will see a similar prompt if you choose to also create multivariate comparisons interactively. 
 
-If you create your comparisons manually, they will automatically start running as soon as you finish entering them. Additionally, your comparisons multivariate and pairwise comparisons will be automatically stored in the `entered_multi_comparisons/` and `entered_pairwise_comparisons/` for your convenience in remembering which comparisons you have run.
+If you create your comparisons manually, they will automatically start running as soon as you finish entering them. Additionally, your pairwise comparisons will be automatically stored in the `entered_pairwise_comparisons/` for your convenience in remembering which comparisons you have run.
 
-If you created the tsv comparisons beforehand, like with pairwise_comparisons.tsv and multi_comparisons.tsv, you can run TMP_comparative.py with flags to point to the comparison tsvs. The command would look like this.
+If you created the tsv comparisons beforehand, like with pairwise_comparisons.tsv, you can run TMP_comparative.py with the -p to point to the comparison tsv. The command would look like this.
 
-`python TMP_comparative.py -p test_data/input/pairwise_comparisons.tsv -m test_data/input/multi_comparisons.tsv`
+`python TMP_comparative.py -p test_data/input/pairwise_comparisons.tsv`
 
-Once you run TMP_comparative.py the output files will be written to the `multi_results/` and `pairwise_results/` directories.
+Once you run TMP_comparative.py the output files will be written to the and `pairwise_results/` directories.
  
-
 # Explanation of output files
 
 ## TMP_empirical_docker.py output
